@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salehub – Fashion Store</title>
+  <link rel="stylesheet" href="css/Styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<div class="topbar">
+  Free Shipping for orders above $200! <a href="#">Shop Now!</a>
+</div>
+
+<header class="header">
+  <div class="header__social">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+  <div class="header__logo">Salehub</div>
+  <div class="header__actions">
+    <a href="#"><i class="fas fa-search"></i></a>
+    <a href="#"><i class="far fa-user"></i></a>
+    <a href="#" class="cart-icon"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+  </div>
+</header>
+
+<nav class="nav">
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Shop</a></li>
+    <li><a href="#">Pages</a></li>
+    <li><a href="#">Blog</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero__content">
+    <span class="hero__eyebrow">New Arrival</span>
+    <h1 class="hero__title">Summer<br>Dresses</h1>
+    <p class="hero__sub">Uncompromising in style, quality and perfection</p>
+    <a href="#" class="btn btn--dark">Shop the Collection</a>
+  </div>
+  <div class="hero__image">
+    <img src="img/anh1.jpg" alt="Summer Dresses" />
+  </div>
+</section>
+
+<div class="quote">
+  <p>"There are no ugly women, there are just the ones who<br><strong>don't know how to make them look good."</strong></p>
+  <span>— Coco Chanel</span>
+</div>
+
+<section class="outfit-feature">
+  <div class="outfit-feature__grid">
+    <div class="outfit-feature__item outfit-feature__item--small">
+      <img src="img/anh2.jpg" alt="Solid Crop Slim Cami Top" />
+      <p>Solid Crop Slim Cami Top</p>
+    </div>
+    <div class="outfit-feature__item outfit-feature__item--main">
+      <span class="outfit-feature__label">Denim Jacket Outfits</span>
+      <p>Show your sense of adventure in a popular outfit</p>
+      <img src="img/anh3.jpg" alt="Denim Jacket" />
+    </div>
+    <div class="outfit-feature__item outfit-feature__item--small">
+      <img src="img/anh4.jpg" alt="High Turtleneck Jumper" />
+      <p>High Turtleneck Jumper</p>
+    </div>
+  </div>
+</section>
+
+<section class="products-section">
+  <h2 class="section-title">Recommended For You</h2>
+  <div class="products-grid" id="recommended-grid">
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh5.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Ruffle Chiffon Blouse" data-price="24.99"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">Ruffle Chiffon Blouse</p>
+        <div class="stars">★★★★★</div>
+        <p class="product-card__price">$24.99</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh6.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Asymmetric Hem Dress" data-price="34.99"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">Asymmetric Hem Dress</p>
+        <div class="stars">★★★★☆</div>
+        <p class="product-card__price">$34.99</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh7.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Blush Wrap Midi" data-price="42.00"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">Blush Wrap Midi</p>
+        <div class="stars">★★★★★</div>
+        <p class="product-card__price">$42.00</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh8.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="High Waist Trousers" data-price="38.00"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">High Waist Trousers</p>
+        <div class="stars">★★★★☆</div>
+        <p class="product-card__price">$38.00</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh9.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Denim Jacket" data-price="59.99"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">Denim Jacket</p>
+        <div class="stars">★★★★★</div>
+        <p class="product-card__price">$59.99</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh10.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Utility Jacket" data-price="65.00"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">High collar Jacket</p>
+        <div class="stars">★★★★☆</div>
+        <p class="product-card__price">$65.00</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh11.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Grey Blazer" data-price="72.00"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">Grey Blazer</p>
+        <div class="stars">★★★★★</div>
+        <p class="product-card__price">$72.00</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh12.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Rust Coord Set" data-price="55.00"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">Rust Coord Set</p>
+        <div class="stars">★★★★☆</div>
+        <p class="product-card__price">$55.00</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trending-section">
+  <div class="trending-section__lifestyle">
+    <img src="img/anh13.png" alt="Lifestyle" />
+  </div>
+  <div class="trending-section__trending">
+    <h3 class="section-title section-title--left">Top Trending</h3>
+    <div class="trending-slider" id="trending-slider">
+      <div class="trending-item">
+        <img src="img/anh14.jpg" alt="" />
+        <div class="trending-item__info">
+          <p class="product-card__name">Two-Tone Puffer Jacket</p>
+          <div class="stars">★★★★★</div>
+          <p class="product-card__price">$89.99</p>
+        </div>
+      </div>
+      <div class="trending-item">
+        <img src="img/anh15.jpg" alt="" />
+        <div class="trending-item__info">
+          <p class="product-card__name">Striped Knit Pullover</p>
+          <div class="stars">★★★★☆</div>
+          <p class="product-card__price">$49.99</p>
+        </div>
+      </div>
+    </div>
+    <div class="trending-nav">
+      <button id="trending-prev"><i class="fas fa-chevron-left"></i></button>
+      <button id="trending-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="products-section">
+  <h2 class="section-title">Best Sellers</h2>
+  <div class="products-grid products-grid--4">
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh15.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Black Oversized Tee" data-price="19.99"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">Black Oversized Tee</p>
+        <div class="stars">★★★★★</div>
+        <p class="product-card__price">$19.99</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh16.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Pink Bomber Jacket" data-price="79.00"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">Pink Bomber Jacket</p>
+        <div class="stars">★★★★★</div>
+        <p class="product-card__price">$79.00</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh17.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Neon Green Parka" data-price="92.00"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">Neon Graphic Parka</p>
+        <div class="stars">★★★★☆</div>
+        <p class="product-card__price">$92.00</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="img/anh18.jpg" alt="" />
+        <div class="product-card__actions">
+          <button class="add-to-cart" data-name="Black Bomber" data-price="85.00"><i class="fas fa-shopping-bag"></i></button>
+          <button><i class="far fa-heart"></i></button>
+        </div>
+      </div>
+      <div class="product-card__info">
+        <p class="product-card__name">Black Bomber Jacket</p>
+        <div class="stars">★★★★★</div>
+        <p class="product-card__price">$85.00</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="promo-banner-split">
+  <div class="promo-banner-split__image">
+    <img src="img/anh19.jpg" alt="Scallop Trim Front View" />
+  </div>
+
+  <div class="promo-banner-split__content">
+    <span class="promo-sub">FEATURED PRODUCTS</span>
+    <h2 class="promo-title">SCALLOP TRIM SOLID TEE</h2>
+    <p class="promo-desc">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+      Vivamus egestas accumsan velit et malesuada ante tempus non viverra.
+    </p>
+    <a href="#" class="btn-promo-shop">SHOP NOW</a>
+  </div>
+
+  <div class="promo-banner-split__image">
+    <img src="img/anh20.jpg" alt="Scallop Trim Back View" />
+  </div>
+</section>
+
+<section class="testimonials">
+  <h2 class="section-title">From Our Customers</h2>
+  <div class="testimonials__grid">
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"Best purchase I've made this autumn! The color and stitching is exquisite and delivers exactly what it promises without ever missing a beat."</p>
+      <div class="testimonial-card__author">
+        <img src="img/anh29.png" alt="" />
+        <div>
+          <strong>— Chloe W.</strong>
+          <span>From Canada</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"Classy and satisfying! I love this brand and store. The shirt supports in a popular and helps for being true to your body. The product is worth every penny."</p>
+      <div class="testimonial-card__author">
+        <img src="img/anh30.png" alt="" />
+        <div>
+          <strong>— Tom S.</strong>
+          <span>From Australia</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="testimonials__dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+<section class="blog-section">
+  <h2 class="section-title">From Our Blog</h2>
+  <div class="blog-grid">
+    <div class="blog-card">
+      <img src="img/anh21.png" alt="" />
+      <div class="blog-card__body">
+        <span class="blog-card__tag">Fashion</span>
+        <h4>3 Dinner Outfit Ideas You'll Wear Well Beyond Valentine's Day</h4>
+        <p>Feb 10, 2024 · 5 min read</p>
+      </div>
+    </div>
+    <div class="blog-card">
+      <img src="img/anh22.png" alt="" />
+      <div class="blog-card__body">
+        <span class="blog-card__tag">Style</span>
+        <h4>How To "Bond With Beauty" According To A Toronto Renowned Experts</h4>
+        <p>Jan 22, 2024 · 4 min read</p>
+      </div>
+    </div>
+    <div class="blog-card">
+      <img src="img/anh23.png" alt="" />
+      <div class="blog-card__body">
+        <span class="blog-card__tag">Lifestyle</span>
+        <h4>The Scarlett Johansson's Shoe Collaboration Is The Shit That Keeps On Giving</h4>
+        <p>Dec 5, 2023 · 6 min read</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="instagram-section">
+  <!-- KHỐI CHỮ BÊN TRÁI -->
+  <div class="instagram-section__left">
+    <div class="insta-icon-wrap">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    </div>
+    <h2>Follow us on Instagram</h2>
+    <p class="instagram-handle">@vinovatheme</p>
+    <p class="instagram-text">
+      Contemporary wardrobe staples and authentic style for the modern man and women. Follow us for the latest trends.<br>
+      Tag us and get featured @vinovatheme
+    </p>
+    <a href="#" class="instagram-link">instagram.com/vinovatheme</a>
+  </div>
+
+  <!-- LƯỚI 6 ẢNH XẾP SO LE CHUẨN MẪU -->
+  <div class="instagram-grid-layout">
+    <!-- Cột 1 -->
+    <div class="insta-box box-1"><img src="img/anh24.png" alt="Nam áo trắng" /></div>
+    <div class="insta-box box-4"><img src="img/anh25.png" alt="Nữ tóc ngắn" /></div>
+    
+    <!-- Cột 2 -->
+    <div class="insta-box box-2"><img src="img/anh13.png" alt="Nữ trung tâm" /></div>
+    <div class="insta-box box-5"><img src="img/anh26.png" alt="Nữ kính cận áo sọc" /></div>
+    
+    <!-- Cột 3 -->
+    <div class="insta-box box-3"><img src="img/anh27.png" alt="Nữ áo khoác nâu" /></div>
+    <div class="insta-box box-6"><img src="img/anh28.png" alt="Nam sơ mi xám" /></div> 
+    <!-- (Bạn có thể đổi img/anh24.jpg ở trên thành tấm ảnh nam sơ mi xám tùy ý) -->
+  </div>
+</section>
+
+<div class="features-bar">
+  <div class="feature-item">
+    <i class="fas fa-shipping-fast"></i>
+    <div>
+      <strong>Free Shipping</strong>
+      <p>On orders above $200</p>
+    </div>
+  </div>
+  <div class="feature-item">
+    <i class="fas fa-headset"></i>
+    <div>
+      <strong>Support 24/7</strong>
+      <p>Always here for you</p>
+    </div>
+  </div>
+  <div class="feature-item">
+    <i class="fas fa-undo-alt"></i>
+    <div>
+      <strong>30-Day Returns</strong>
+      <p>Easy return policy</p>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <h3 class="footer__logo">Salehub</h3>
+      <p>Your one-stop fashion destination for quality styles at great prices.</p>
+      <div class="footer__social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <h4>Customer Support</h4>
+      <ul>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Track Order</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Size Guide</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Our Shop</h4>
+      <ul>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Sale</a></li>
+        <li><a href="#">Lookbook</a></li>
+        <li><a href="#">Gift Cards</a></li>
+      </ul>
+    </div>
+    <div class="footer__col footer__newsletter">
+      <h4>Newsletter</h4>
+      <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+      <form class="newsletter-form" onsubmit="return false;">
+        <input type="email" placeholder="Enter your email address" />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>© 2024 Salehub. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-drawer__header">
+    <h3>Shopping Bag (<span id="cart-count-drawer">0</span>)</h3>
+    <button id="close-cart"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-drawer__items" id="cart-items"></div>
+  <div class="cart-drawer__footer">
+    <div class="cart-total">Total: <strong id="cart-total">$0.00</strong></div>
+    <a href="#" class="btn btn--dark" style="width:100%;text-align:center;">Checkout</a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

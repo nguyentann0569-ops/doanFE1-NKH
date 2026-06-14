@@ -1,0 +1,1148 @@
+/* =====================
+   RESET & BASE
+======================== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --black: #111111;
+  --white: #ffffff;
+  --gray-light: #f5f5f3;
+  --gray-mid: #e8e8e8;
+  --gray-text: #888888;
+  --accent: #c8b49a;
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Jost', sans-serif;
+  --max-w: 1200px;
+  --transition: 0.3s ease;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-sans);
+  color: var(--black);
+  background: var(--white);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { display: block; width: 100%; object-fit: cover; }
+
+/* =====================
+   UTILITIES
+======================== */
+.section-title {
+  text-align: center;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  margin-bottom: 36px;
+}
+.section-title--left { text-align: left; }
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all var(--transition);
+  border: none;
+}
+.btn--dark {
+  background: var(--black);
+  color: var(--white);
+}
+.btn--dark:hover { background: #333; }
+.btn--outline {
+  background: transparent;
+  color: var(--black);
+  border: 1.5px solid var(--black);
+}
+.btn--outline:hover { background: var(--black); color: var(--white); }
+
+/* =====================
+   TOP BAR
+======================== */
+.topbar {
+  background: var(--black);
+  color: var(--white);
+  text-align: center;
+  font-size: 12px;
+  padding: 9px 16px;
+  letter-spacing: 0.5px;
+}
+.topbar a { color: var(--white); text-decoration: underline; margin-left: 6px; }
+
+/* =====================
+   HEADER
+======================== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 48px;
+  border-bottom: 1px solid var(--gray-mid);
+  position: sticky;
+  top: 0;
+  background: var(--white);
+  z-index: 100;
+}
+.header__logo {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.header__social a,
+.header__actions a {
+  color: var(--black);
+  margin: 0 7px;
+  font-size: 14px;
+  transition: color var(--transition);
+}
+.header__social a:hover, .header__actions a:hover { color: var(--gray-text); }
+
+.cart-icon { position: relative; }
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: var(--black);
+  color: var(--white);
+  font-size: 10px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+/* =====================
+   NAV
+======================== */
+.nav {
+  border-bottom: 1px solid var(--gray-mid);
+  display: flex;
+  justify-content: center;
+}
+.nav ul {
+  display: flex;
+  gap: 40px;
+  padding: 14px 0;
+}
+.nav ul li a {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--black);
+  position: relative;
+  padding-bottom: 2px;
+}
+.nav ul li a::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 0; height: 1.5px;
+  background: var(--black);
+  transition: width var(--transition);
+}
+.nav ul li a:hover::after { width: 100%; }
+
+/* =====================
+   HERO
+======================== */
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: 520px;
+  background: #f0ece6;
+  padding: 60px 80px;
+  overflow: hidden;
+  position: relative;
+}
+.hero__content {
+  flex: 1;
+  z-index: 2;
+}
+.hero__eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gray-text);
+  display: block;
+  margin-bottom: 12px;
+}
+.hero__title {
+  font-family: var(--font-serif);
+  font-size: clamp(52px, 7vw, 88px);
+  font-weight: 600;
+  line-height: 1.0;
+  letter-spacing: -1px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+.hero__sub {
+  font-size: 13px;
+  color: var(--gray-text);
+  margin-bottom: 32px;
+  max-width: 260px;
+}
+.hero__image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+.hero__image img {
+  height: 480px;
+  width: auto;
+  max-width: 440px;
+  object-fit: cover;
+}
+
+/* =====================
+   QUOTE
+======================== */
+.quote {
+  text-align: center;
+  padding: 60px 48px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.quote p {
+  font-family: var(--font-serif);
+  font-size: clamp(16px, 2.2vw, 22px);
+  font-style: italic;
+  line-height: 1.7;
+  color: var(--black);
+}
+.quote span {
+  display: block;
+  margin-top: 14px;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gray-text);
+}
+
+/* =====================
+   OUTFIT FEATURE
+======================== */
+.outfit-feature {
+  padding: 0 48px 60px;
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+.outfit-feature__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.outfit-feature__item img {
+  height: 340px;
+  object-fit: cover;
+}
+.outfit-feature__item p {
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.outfit-feature__item--main { position: relative; }
+.outfit-feature__label {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 6px;
+}
+.outfit-feature__item--main p { font-size: 12px; color: var(--gray-text); margin-bottom: 12px; }
+.outfit-feature__item--main img { height: 380px; }
+
+/* =====================
+   PRODUCTS SECTION
+======================== */
+.products-section {
+  padding: 60px 48px;
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.product-card { cursor: pointer; }
+.product-card__img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+.product-card__img-wrap img {
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.product-card:hover .product-card__img-wrap img { transform: scale(1.04); }
+
+.product-card__actions {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  transition: all var(--transition);
+}
+.product-card:hover .product-card__actions { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+.product-card__actions button {
+  background: var(--white);
+  border: none;
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 13px;
+  display: flex; align-items: center; justify-content: center;
+  transition: background var(--transition);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.product-card__actions button:hover { background: var(--black); color: var(--white); }
+
+.product-card__info { padding: 12px 0 0; }
+.product-card__name { font-size: 13px; font-weight: 400; margin-bottom: 4px; }
+.stars { color: #111; font-size: 12px; margin-bottom: 4px; letter-spacing: 1px; }
+.product-card__price { font-size: 14px; font-weight: 600; }
+
+/* =====================
+   TRENDING SECTION
+======================== */
+.trending-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 400px;
+  max-width: 100%;
+}
+.trending-section__lifestyle img {
+  height: 400px;
+  object-fit: cover;
+}
+.trending-section__trending {
+  padding: 48px;
+  background: var(--gray-light);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.trending-slider { display: flex; gap: 20px; overflow: hidden; }
+.trending-item {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  min-width: 100%;
+  transition: transform 0.4s ease;
+}
+.trending-item img {
+  width: 120px;
+  height: 140px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.trending-item__info { flex: 1; }
+.trending-nav { display: flex; gap: 10px; margin-top: 20px; }
+.trending-nav button {
+  width: 36px; height: 36px;
+  border: 1.5px solid var(--black);
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all var(--transition);
+}
+.trending-nav button:hover { background: var(--black); color: var(--white); }
+
+/* =====================
+   PROMO BANNER (CẬP NHẬT 3 KHỐI ĐỐI XỨNG)
+======================== */
+/* =====================
+   PROMO BANNER (CỐ ĐỊNH LỖI HIỂN THỊ ĐỐI XỨNG)
+======================== */
+.promo-banner-split {
+  display: flex;
+  width: 100%;
+  background-color: #f4f4f2; /* Màu nền xám kem nhạt giống mẫu */
+  align-items: center;
+  justify-content: space-between;
+  margin: 60px 0;
+}
+
+/* Chia tỷ lệ: Ảnh trái chiếm 35%, Chữ giữa chiếm 30%, Ảnh phải chiếm 35% */
+.promo-banner-split__image {
+  flex: 0 0 35%;
+  max-width: 35%;
+  display: flex;
+}
+
+.promo-banner-split__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.promo-banner-split__content {
+  flex: 0 0 30%;
+  max-width: 30%;
+  text-align: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.promo-sub {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: #999999;
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.promo-title {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--black);
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.promo-desc {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: #555555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  padding: 0 10px;
+}
+
+.btn-promo-shop {
+  display: inline-block;
+  padding: 14px 36px;
+  background-color: var(--white);
+  color: var(--black);
+  text-decoration: none;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: all var(--transition);
+  border: 1px solid transparent;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.btn-promo-shop:hover {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+/* =====================
+   TỐI ƯU TRÊN THIẾT BỊ DI ĐỘNG (RESPONSIVE)
+======================== */
+@media (max-width: 992px) {
+  .promo-banner-split__title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .promo-banner-split {
+    flex-direction: column; /* Chuyển thành hàng dọc trên điện thoại */
+  }
+  .promo-banner-split__image {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .promo-banner-split__content {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 50px 24px;
+    order: 2; /* Đưa khối chữ xuống dưới tấm ảnh đầu tiên */
+  }
+}
+
+/* =====================
+   TESTIMONIALS
+======================== */
+.testimonials {
+  padding: 80px 48px;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  text-align: center;
+}
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+.testimonial-card {
+  text-align: left;
+  background: var(--gray-light);
+  padding: 32px;
+}
+.testimonial-card .stars { margin-bottom: 14px; }
+.testimonial-card p { font-size: 13px; line-height: 1.8; color: #555; margin-bottom: 20px; }
+.testimonial-card__author { display: flex; align-items: center; gap: 12px; }
+.testimonial-card__author img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.testimonial-card__author strong { display: block; font-size: 13px; }
+.testimonial-card__author span { font-size: 11px; color: var(--gray-text); }
+
+.testimonials__dots { display: flex; justify-content: center; gap: 8px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gray-mid); cursor: pointer; }
+.dot.active { background: var(--black); }
+
+/* =====================
+   BLOG
+======================== */
+.blog-section {
+  padding: 60px 48px;
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.blog-card { cursor: pointer; }
+.blog-card img {
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.blog-card:hover img { transform: scale(1.03); }
+.blog-card { overflow: hidden; }
+.blog-card__body { padding: 16px 0; }
+.blog-card__tag {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gray-text);
+  display: block;
+  margin-bottom: 8px;
+}
+.blog-card__body h4 {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+.blog-card__body p { font-size: 11px; color: var(--gray-text); }
+
+/* =====================
+   INSTAGRAM
+======================== */
+/* =====================
+   INSTAGRAM GRID SO LE NGHỆ THUẬT
+======================== */
+.instagram-section {
+  display: flex;
+  align-items: center;
+  background-color: #f6f5f1; /* Màu kem nhạt chuẩn theo ảnh mẫu */
+  padding: 80px 60px;
+  gap: 60px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Khối chữ bên trái chiếm 35% */
+.instagram-section__left {
+  flex: 0 0 35%;
+  max-width: 35%;
+}
+
+.insta-icon-wrap {
+  color: #a8a8a8;
+  margin-bottom: 20px;
+}
+
+.instagram-section__left h2 {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 5px;
+  letter-spacing: -0.5px;
+}
+
+.instagram-handle {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  color: #777777;
+  margin-bottom: 30px;
+}
+
+.instagram-text {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  color: #666666;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.instagram-link {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: #888888;
+  text-decoration: none;
+  border-bottom: 1px solid #cccccc;
+  padding-bottom: 3px;
+  transition: all var(--transition);
+}
+.instagram-link:hover { color: var(--black); border-color: var(--black); }
+
+/* Khối lưới ảnh bên phải chiếm 65% */
+.instagram-grid-layout {
+  flex: 0 0 65%;
+  max-width: 65%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Tạo 3 cột đứng bằng nhau */
+  grid-auto-rows: minmax(130px, auto);    /* Chiều cao tự động tối thiểu cho hàng */
+  gap: 15px;                              /* Khoảng cách giữa các ô ảnh */
+}
+
+.insta-box {
+  overflow: hidden;
+  background-color: #eee; /* Nền xám nhẹ dự phòng nếu ảnh lỗi */
+}
+
+.insta-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ĐỊNH VỊ TOẠ ĐỘ SO LE (Xếp chính xác theo mẫu 16.41.51) */
+.box-1 { grid-column: 1 / 2; grid-row: 1 / 3; margin-top: 50px; } /* Ảnh nam áo trắng thụt xuống */
+.box-4 { grid-column: 1 / 2; grid-row: 3 / 4; }                  /* Ảnh nữ tóc ngắn */
+
+.box-2 { grid-column: 2 / 3; grid-row: 1 / 3; }                  /* Ảnh nữ trung tâm cao nhất */
+.box-5 { grid-column: 2 / 3; grid-row: 3 / 5; }                  /* Ảnh nữ kính cận áo sọc */
+
+.box-3 { grid-column: 3 / 4; grid-row: 1 / 2; margin-top: 50px; } /* Ảnh nữ áo khoác nâu */
+.box-6 { grid-column: 3 / 4; grid-row: 2 / 4; }                  /* Ảnh nam sơ mi xám ngồi ghế */
+
+/* TỰ ĐỘNG THÍCH ỨNG MÀN HÌNH (RESPONSIVE) */
+@media (max-width: 1024px) {
+  .instagram-section {
+    flex-direction: column;
+    padding: 60px 24px;
+    gap: 40px;
+  }
+  .instagram-section__left, .instagram-grid-layout {
+    flex: 0 0 100%;
+    max-width: 100%;
+    text-align: center;
+  }
+  .instagram-grid-layout {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  /* Tắt dịch chuyển thụt lề khi ở màn hình nhỏ để tránh khoảng trống xấu */
+  .box-1, .box-3 { margin-top: 0; }
+}
+
+@media (max-width: 600px) {
+  .instagram-grid-layout {
+    grid-template-columns: repeat(2, 1fr); /* Điện thoại hiển thị 2 cột */
+  }
+}
+/* =====================
+   FEATURES BAR
+======================== */
+.features-bar {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  padding: 40px 48px;
+  border-top: 1px solid var(--gray-mid);
+  border-bottom: 1px solid var(--gray-mid);
+}
+.feature-item { display: flex; align-items: center; gap: 16px; }
+.feature-item i { font-size: 28px; color: var(--black); }
+.feature-item strong { display: block; font-size: 14px; font-weight: 600; }
+.feature-item p { font-size: 12px; color: var(--gray-text); }
+
+/* =====================
+   FOOTER
+======================== */
+.footer {
+  background: var(--black);
+  color: #ccc;
+  padding: 60px 48px 0;
+}
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.8fr;
+  gap: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid #333;
+}
+.footer__logo {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  color: var(--white);
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+.footer__brand p { font-size: 12px; color: #aaa; margin-bottom: 20px; }
+.footer__social a { color: #aaa; margin-right: 14px; font-size: 14px; transition: color var(--transition); }
+.footer__social a:hover { color: var(--white); }
+
+.footer__col h4 {
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+.footer__col ul li { margin-bottom: 10px; }
+.footer__col ul li a { font-size: 12px; color: #aaa; transition: color var(--transition); }
+.footer__col ul li a:hover { color: var(--white); }
+
+.footer__newsletter h4 { color: var(--white); font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 18px; }
+.footer__newsletter p { font-size: 12px; color: #aaa; margin-bottom: 16px; }
+
+.newsletter-form { display: flex; flex-direction: column; gap: 10px; }
+.newsletter-form input {
+  padding: 11px 14px;
+  background: #222;
+  border: 1px solid #444;
+  color: var(--white);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  outline: none;
+}
+.newsletter-form input::placeholder { color: #666; }
+.newsletter-form button {
+  background: var(--white);
+  color: var(--black);
+  border: none;
+  padding: 11px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background var(--transition);
+}
+.newsletter-form button:hover { background: var(--accent); }
+
+.footer__bottom {
+  text-align: center;
+  padding: 20px;
+  font-size: 11px;
+  color: #555;
+}
+
+/* =====================
+   CART DRAWER
+======================== */
+.cart-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 200;
+}
+.cart-drawer {
+  position: fixed;
+  top: 0; right: -420px;
+  width: 380px;
+  height: 100vh;
+  background: var(--white);
+  z-index: 300;
+  display: flex;
+  flex-direction: column;
+  transition: right 0.35s ease;
+  box-shadow: -4px 0 20px rgba(0,0,0,0.12);
+}
+.cart-drawer.open { right: 0; }
+.cart-overlay.open { display: block; }
+
+.cart-drawer__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid var(--gray-mid);
+}
+.cart-drawer__header h3 { font-size: 16px; font-weight: 600; }
+.cart-drawer__header button { background: none; border: none; cursor: pointer; font-size: 18px; }
+
+.cart-drawer__items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 24px;
+}
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--gray-mid);
+  gap: 12px;
+}
+.cart-item__name { font-size: 13px; font-weight: 500; }
+.cart-item__price { font-size: 13px; color: var(--gray-text); }
+.cart-item__remove { background: none; border: none; cursor: pointer; color: var(--gray-text); font-size: 16px; }
+.cart-item__remove:hover { color: var(--black); }
+
+.cart-drawer__footer {
+  padding: 24px;
+  border-top: 1px solid var(--gray-mid);
+}
+.cart-total { font-size: 15px; margin-bottom: 16px; }
+
+/* =====================
+   RESPONSIVE
+======================== */
+@media (max-width: 1024px) {
+  .header { padding: 16px 24px; }
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+  .instagram-section { grid-template-columns: 1fr; }
+  .instagram-section__left { padding-right: 0; margin-bottom: 24px; }
+  .instagram-section__grid { grid-template-columns: repeat(3, 1fr); }
+  .trending-section { grid-template-columns: 1fr; }
+  .trending-section__lifestyle { display: none; }
+  .outfit-feature__grid { grid-template-columns: 1fr 1fr; }
+  .outfit-feature__grid .outfit-feature__item--main { grid-column: span 2; order: -1; }
+}
+
+@media (max-width: 768px) {
+  .header__social { display: none; }
+  .hero { flex-direction: column; padding: 48px 24px; min-height: auto; }
+  .hero__image img { height: 300px; max-width: 100%; margin-top: 24px; }
+  .nav ul { gap: 20px; font-size: 11px; }
+  .outfit-feature__grid { grid-template-columns: 1fr; }
+  .outfit-feature__grid .outfit-feature__item--main { grid-column: auto; order: 0; }
+  .products-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  
+  /* Cập nhật responsive cho banner mới */
+  .promo-banner-split { flex-direction: column; }
+  .promo-banner-split__content {
+    position: relative;
+    left: 0; top: 0;
+    transform: none;
+    width: 100%;
+    padding: 40px 24px;
+  }
+  
+  .testimonials__grid { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .features-bar { flex-direction: column; align-items: center; gap: 24px; }
+  .footer__grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .instagram-section__grid { grid-template-columns: repeat(3, 1fr); }
+  .products-section, .blog-section { padding: 40px 24px; }
+  .trending-section__trending { padding: 32px 24px; }
+}
+
+@media (max-width: 480px) {
+  .nav { overflow-x: auto; }
+  .nav ul { flex-wrap: nowrap; padding: 12px 16px; }
+  .footer__grid { grid-template-columns: 1fr; }
+  .instagram-section__grid { grid-template-columns: repeat(2, 1fr); }
+  .cart-drawer { width: 100%; }
+}
+/* =========================================
+   FIX IMAGE POSITION & NO CROPPING
+========================================= */
+
+/* Reset ảnh */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+  align-items: center;
+}
+
+.hero__image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: visible;
+}
+
+.hero__image img {
+  height: auto;
+  max-height: 580px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* =========================================
+   OUTFIT FEATURE
+========================================= */
+
+.outfit-feature__item img,
+.outfit-feature__item--main img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 2px;
+}
+
+/* =========================================
+   PRODUCTS
+========================================= */
+
+.product-card__img-wrap {
+  overflow: hidden;
+}
+
+.product-card__img-wrap img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* =========================================
+   TRENDING
+========================================= */
+
+.trending-item img {
+  width: 120px;
+  height: 140px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.trending-section__lifestyle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.trending-section__lifestyle img {
+  width: 100%;
+  height: 100%;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+/* =========================================
+   PROMO BANNER
+========================================= */
+
+.promo-banner-split {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.promo-banner-split__image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.promo-banner-split__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+/* =========================================
+   BLOG
+========================================= */
+
+.blog-card {
+  overflow: hidden;
+}
+
+.blog-card img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* =========================================
+   TESTIMONIAL
+========================================= */
+
+.testimonial-card__author img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+
+/* =========================================
+   INSTAGRAM SECTION
+========================================= */
+
+.instagram-section {
+  overflow: hidden;
+}
+
+.instagram-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.insta-box {
+  overflow: hidden;
+  position: relative;
+}
+
+.insta-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Bố cục chuẩn */
+.box-1 {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  margin-top: 0;
+}
+
+.box-2 {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+.box-3 {
+  grid-column: 3;
+  grid-row: 1;
+  margin-top: 0;
+}
+
+.box-4 {
+  grid-column: 1;
+  grid-row: 3;
+}
+
+.box-5 {
+  grid-column: 2;
+  grid-row: 3 / span 2;
+}
+
+.box-6 {
+  grid-column: 3;
+  grid-row: 2 / span 2;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer img {
+  object-fit: contain;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+  .instagram-section {
+    flex-direction: column;
+  }
+
+  .instagram-section__left,
+  .instagram-grid-layout {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .box-1,
+  .box-3 {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .hero__image img {
+    max-width: 100%;
+  }
+
+  .promo-banner-split {
+    flex-direction: column;
+  }
+
+  .promo-banner-split__image {
+    width: 100%;
+  }
+
+  .promo-banner-split__content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .instagram-grid-layout {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .box-1,
+  .box-2,
+  .box-3,
+  .box-4,
+  .box-5,
+  .box-6 {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .instagram-grid-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .product-card__img-wrap img {
+    aspect-ratio: 1/1.3;
+  }
+}
